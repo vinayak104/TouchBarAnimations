@@ -108,3 +108,13 @@ TouchBarAnimations has a dedicated **Animated Text** mode separate from the visu
 
 - macOS 14.0 or later
 - MacBook with a Touch Bar (Apple Silicon or Intel — universal binary)
+
+---
+
+## Support / Payment
+
+If you enjoy **TouchBarAnimations** and would like to support development:
+
+- **UPI ID:** `vinayakpatil1092@oksbi`
+
+<img src="assets/upi-qr.png" alt="UPI QR Code" width="220" />
